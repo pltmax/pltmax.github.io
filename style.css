@@ -1,0 +1,114 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap');
+
+body {
+    font-family: 'Space Grotesk', sans-serif;
+    background-color: #131432;
+    color: #F4F4F4;
+    line-height: 1.6;
+    padding: 20px;
+}
+
+/* Title styles */
+h1 {
+    font-size: 2.8rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    color: #F4F4F4;
+    text-align: center;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+/* Subtitle style */
+h2 {
+    font-size: 1.6rem;
+    font-weight: 600;
+    margin-bottom: 0.8rem;
+    color: #ffa7fe;
+    padding-bottom: 0.5rem;
+    padding-left: 30px;
+}
+
+/* Second subtitle style */
+h3 {
+    font-size: 1.4rem;
+    font-weight: 500;
+    margin-bottom: 0.6rem;
+    color: #A2A2A2;
+}
+
+/* Paragraphs style */
+p {
+    font-size: 1.1rem;
+    margin-bottom: 1rem;
+    color: #F4F4F4;
+    text-align: justify;
+    padding: 0 30px;
+}
+
+/* Hyperlink style */
+a {
+    font-size: 1.6rem;
+    font-weight: 600;
+    margin-bottom: 0.8rem;
+    color: #ffa7fe;
+    padding-bottom: 0.5rem;
+    padding-left: 30px;
+}
+
+/* Card style */
+.card {
+    border: 2px solid #8000FF;
+    border-radius: 5px;
+    padding: 15px;
+    margin: 0 10%;
+    width: 550px;
+    height: 550px;
+    text-align: center;
+    box-shadow: 
+        0 8px 32px rgba(128, 0, 255, 0.3),
+        0 4px 16px rgba(252, 55, 248, 0.2),
+        inset 0 1px 2px rgba(255, 255, 255, 0.1);
+    transition: all 0.3s ease;
+    backdrop-filter: blur(10px);
+}
+
+/* Hover effect on the card */
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 
+        0 12px 40px rgba(159, 62, 255, 0.4),
+        0 6px 20px rgba(255, 156, 253, 0.3),
+        inset 0 1px 2px rgba(255, 255, 255, 0.15);
+    border-color: #FC37F8;
+}
+
+/* Images inside the cards */
+.card img {
+    width: 95%;
+    height: 90%;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 5px;
+    border: 1px solid #A2A2A2;
+    transition: all 0.3s ease;
+}
+
+/* Hover effect on the image inside the card */
+.card img:hover {
+    border-color: #ffa7fe;
+    box-shadow: 0 4px 15px rgba(252, 55, 248, 0.3);
+}
+
+/* Card titles */
+.card-title {
+    font-size: 0.95rem;
+    font-weight: 300;
+    color: #ffa7fe;
+}
+
+/* Card grids */
+.cards-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    margin: 15px ;
+}
